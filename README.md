@@ -2,13 +2,9 @@
 
 > A multi-agent research assistant where **every claim in the report is verifiable**. A planner decomposes your question, worker agents retrieve and synthesize evidence, and a **critic fact-checks every claim against its sources** before it's allowed into the output. Click any sentence and see the exact sources that support it — or the flag explaining why it couldn't be verified.
 
-**🎥 Demo video:** _[60–90s Loom of the clickable claim-to-source UI — placeholder, to record]_
-
 Tribunal's entire reason to exist is **verifiability, which it *measures* rather than asserts.** The headline number is not "it works" — it's the critic's precision/recall at catching unsupported claims, reported honestly below as a v1 baseline.
 
 ---
-
-## Why this is a deliberate 2–3 week build (not a weekend AutoGPT clone)
 
 Standing up four agents and a state machine is fast; AI assistants are good at it. **What takes real time is making the critic reliable** — catching genuine hallucinations without over-flagging valid claims — and that balance only comes from iterating against an evaluation harness, which is itself substantial work to build. The value of this project is verifiability, and verifiability has to be *proven*. So this repository is the **complete, correct, measurable architecture** plus an **honest initial measurement** and a clearly factored critic you iterate on. That framing is a strength, not an apology.
 
@@ -96,56 +92,6 @@ These are the **real, reproducible numbers measured in this repo with zero keys*
 Set `OPENAI_API_KEY` (and optionally `TRIBUNAL_OPENAI_JUDGE_MODEL`) and re-run `make eval`. The harness is provider-agnostic — it will use the real GPT-4o judge and write fresh numbers to `eval/results.json`. **Expand the labeled set generously** (the spec calls this the one place to spend); the scorer and runner scale as-is.
 
 ---
-
-## Quickstart
-
-Everything runs **fully offline with no keys** (deterministic offline LLM + fixture search + local embeddings), so you can see the whole pipeline, tests, and eval immediately. Add keys to upgrade each layer.
-
-### With `make`
-```bash
-make install                                   # venv + deps
-make research Q="Does intermittent fasting improve metabolic health?"
-make eval                                      # critic precision/recall + baseline
-make test                                      # pytest (offline)
-make serve                                     # backend on :8000   (separate terminal)
-make frontend                                  # Vite UI on :5173    (needs Node 18+)
-make docker                                    # docker compose up --build
-```
-
-### Without `make` (Windows PowerShell)
-```powershell
-py -3.11 -m venv .venv
-.venv\Scripts\python -m pip install -U pip
-.venv\Scripts\python -m pip install -r requirements.txt
-
-.venv\Scripts\python -m tribunal.cli "Does intermittent fasting improve metabolic health?" --show-trace
-.venv\Scripts\python -m eval.run_eval
-.venv\Scripts\python -m pytest -q
-.venv\Scripts\python -m uvicorn server.main:app --reload --port 8000
-# Frontend (needs Node):  cd frontend ; npm install ; npm run dev
-```
-
-### Without `make` (Unix)
-```bash
-python3.11 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
-python -m tribunal.cli "..." --show-trace      # add --no-critic for the baseline
-python -m eval.run_eval && pytest -q
-uvicorn server.main:app --reload --port 8000
-```
-
-Open **http://localhost:5173** — the UI loads a bundled sample report (real critic output over the labeled set, with all three statuses), then run your own question or toggle the critic off to *see* the difference.
-
-### Environment variables (all optional — see [`.env.example`](.env.example))
-| Var | Effect |
-|---|---|
-| `OPENAI_API_KEY` | Real GPT-4o agents + judge + `text-embedding-3-small` embeddings |
-| `ANTHROPIC_API_KEY` | Claude Sonnet behind the same interface (`TRIBUNAL_LLM_PROVIDER=anthropic`) |
-| `TAVILY_API_KEY` / `BRAVE_SEARCH_API_KEY` | Live web search instead of the offline fixture corpus |
-| `TRIBUNAL_LLM_PROVIDER`, `TRIBUNAL_SEARCH_PROVIDER`, `TRIBUNAL_EMBEDDER` | Force a specific provider (`auto` by default based on keys) |
-
----
-
 ## Design decisions
 
 **1. Verification is two distinct, separately-testable layers (cheap → expensive).**
@@ -217,5 +163,3 @@ tribunal/
 5. Record the Loom demo of the clickable UI.
 
 ---
-
-_Built around the one problem most multi-agent demos ignore and that actually matters in production: **hallucination and verifiability.** A research agent that confidently cites things it made up is worse than useless — so Tribunal measures whether its critic actually catches them._
