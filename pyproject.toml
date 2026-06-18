@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tribunal"
+version = "0.1.0"
+description = "Multi-agent research assistant where every claim in the report is verifiable."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Omar Ebead" }]
+dynamic = ["dependencies"]
+
+[project.scripts]
+tribunal = "tribunal.cli:main"
+
+[tool.setuptools]
+packages = ["tribunal", "tribunal.agents", "tribunal.orchestration", "tribunal.retrieve", "tribunal.verify", "tribunal.llm", "eval", "server"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

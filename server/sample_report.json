@@ -1,0 +1,1045 @@
+{
+  "question": "Sample fact-check across mixed-topic claims",
+  "sections": [
+    {
+      "heading": "What does established science say on these questions?",
+      "sub_question_id": "sq_0f6a31d71e",
+      "sentences": [
+        {
+          "text": "The Great Barrier Reef is the world's largest coral reef system.",
+          "claim_id": "clm_8c23fc59df",
+          "status": "supported"
+        },
+        {
+          "text": "Pure water boils at 100 degrees Celsius at sea-level pressure.",
+          "claim_id": "clm_79c7d86e4f",
+          "status": "supported"
+        },
+        {
+          "text": "Python is a dynamically typed programming language.",
+          "claim_id": "clm_2a7721db77",
+          "status": "supported"
+        },
+        {
+          "text": "Apollo 11 landed the first humans on the Moon in 1969.",
+          "claim_id": "clm_c402d5867f",
+          "status": "supported"
+        },
+        {
+          "text": "Vitamin C is a water-soluble vitamin.",
+          "claim_id": "clm_faf1215bca",
+          "status": "supported"
+        },
+        {
+          "text": "Honey can crystallize over time as glucose comes out of solution.",
+          "claim_id": "clm_f5ab190b3b",
+          "status": "supported"
+        },
+        {
+          "text": "The Amazon discharges more water than any other river on Earth.",
+          "claim_id": "clm_542fbae76b",
+          "status": "unverifiable"
+        }
+      ]
+    },
+    {
+      "heading": "Which widely repeated beliefs are actually false?",
+      "sub_question_id": "sq_0f95df8b94",
+      "sentences": [
+        {
+          "text": "The Sahara is the largest desert in the world.",
+          "claim_id": "clm_934e8e3a73",
+          "status": "supported"
+        },
+        {
+          "text": "Lightning never strikes the same place twice.",
+          "claim_id": "clm_9f8e157fe9",
+          "status": "supported"
+        },
+        {
+          "text": "The Great Wall of China is visible from space with the naked eye.",
+          "claim_id": "clm_353d9cd75c",
+          "status": "contradicted"
+        },
+        {
+          "text": "Electric vehicles produce zero lifecycle carbon emissions.",
+          "claim_id": "clm_f2f088ec56",
+          "status": "contradicted"
+        },
+        {
+          "text": "Goldfish have a memory span of only a few seconds.",
+          "claim_id": "clm_e6f0066d42",
+          "status": "unverifiable"
+        },
+        {
+          "text": "Humans only use ten percent of their brains.",
+          "claim_id": "clm_b7fc30bb58",
+          "status": "unverifiable"
+        }
+      ]
+    },
+    {
+      "heading": "Which claims could not be settled from the available sources?",
+      "sub_question_id": "sq_9bf6743f87",
+      "sentences": [
+        {
+          "text": "Moderate coffee consumption increases the risk of heart disease.",
+          "claim_id": "clm_784a34b1a0",
+          "status": "contradicted"
+        },
+        {
+          "text": "Saturn has more than 140 confirmed moons.",
+          "claim_id": "clm_c5389bda9a",
+          "status": "unverifiable"
+        },
+        {
+          "text": "Regular meditation lowers blood pressure in adults with hypertension.",
+          "claim_id": "clm_f8572c7bc1",
+          "status": "unverifiable"
+        },
+        {
+          "text": "The company's revenue grew thirty percent in 2023.",
+          "claim_id": "clm_c85a5a96c6",
+          "status": "unverifiable"
+        },
+        {
+          "text": "The protein-folding problem was substantially advanced by deep learning in 2020.",
+          "claim_id": "clm_928c876d81",
+          "status": "unverifiable"
+        },
+        {
+          "text": "Tokyo is the most populous metropolitan area in the world.",
+          "claim_id": "clm_f3912ff9bd",
+          "status": "unverifiable"
+        },
+        {
+          "text": "A daily glass of red wine is beneficial for heart health.",
+          "claim_id": "clm_8e71be38c9",
+          "status": "unverifiable"
+        }
+      ]
+    }
+  ],
+  "plan": {
+    "question": "Sample fact-check across mixed-topic claims",
+    "sub_questions": [
+      {
+        "id": "sq_0f6a31d71e",
+        "text": "What does established science say on these questions?",
+        "rationale": null
+      },
+      {
+        "id": "sq_0f95df8b94",
+        "text": "Which widely repeated beliefs are actually false?",
+        "rationale": null
+      },
+      {
+        "id": "sq_9bf6743f87",
+        "text": "Which claims could not be settled from the available sources?",
+        "rationale": null
+      }
+    ],
+    "notes": null
+  },
+  "claims": {
+    "clm_8c23fc59df": {
+      "id": "clm_8c23fc59df",
+      "text": "The Great Barrier Reef is the world's largest coral reef system.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s01"
+      ],
+      "evidence": [
+        {
+          "source_id": "s01",
+          "quote": "The Great Barrier Reef, off the coast of Queensland, Australia, is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands.",
+          "kind": "supporting",
+          "grounding_score": 0.8558
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.8558,
+        "grounding_passed": true,
+        "best_source_id": "s01",
+        "best_passage": "The Great Barrier Reef, off the coast of Queensland, Australia, is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.7115,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "The Great Barrier Reef, off the coast of Queensland, Australia, is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.004,
+        "notes": null
+      }
+    },
+    "clm_79c7d86e4f": {
+      "id": "clm_79c7d86e4f",
+      "text": "Pure water boils at 100 degrees Celsius at sea-level pressure.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s02"
+      ],
+      "evidence": [
+        {
+          "source_id": "s02",
+          "quote": "At standard atmospheric pressure, which is the pressure at sea level, pure water boils at 100 degrees Celsius, equivalent to 212 degrees Fahrenheit.",
+          "kind": "supporting",
+          "grounding_score": 0.9104
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.9104,
+        "grounding_passed": true,
+        "best_source_id": "s02",
+        "best_passage": "At standard atmospheric pressure, which is the pressure at sea level, pure water boils at 100 degrees Celsius, equivalent to 212 degrees Fahrenheit.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.8208,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "At standard atmospheric pressure, which is the pressure at sea level, pure water boils at 100 degrees Celsius, equivalent to 212 degrees Fahrenheit.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": null
+      }
+    },
+    "clm_2a7721db77": {
+      "id": "clm_2a7721db77",
+      "text": "Python is a dynamically typed programming language.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s03"
+      ],
+      "evidence": [
+        {
+          "source_id": "s03",
+          "quote": "Python is an interpreted, high-level, general-purpose programming language.",
+          "kind": "supporting",
+          "grounding_score": 0.8043
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.8043,
+        "grounding_passed": true,
+        "best_source_id": "s03",
+        "best_passage": "Python is an interpreted, high-level, general-purpose programming language. It is dynamically typed and garbage-collected, and was created by Guido van Rossum.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.6086,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "Python is an interpreted, high-level, general-purpose programming language.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.0025,
+        "notes": null
+      }
+    },
+    "clm_c402d5867f": {
+      "id": "clm_c402d5867f",
+      "text": "Apollo 11 landed the first humans on the Moon in 1969.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s04"
+      ],
+      "evidence": [
+        {
+          "source_id": "s04",
+          "quote": "On July 20, 1969, the Apollo 11 mission landed the first two humans on the Moon.",
+          "kind": "supporting",
+          "grounding_score": 0.8603
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.8603,
+        "grounding_passed": true,
+        "best_source_id": "s04",
+        "best_passage": "On July 20, 1969, the Apollo 11 mission landed the first two humans on the Moon. Commander Neil Armstrong and pilot Buzz Aldrin walked on the lunar surface.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.7206,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "On July 20, 1969, the Apollo 11 mission landed the first two humans on the Moon.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": null
+      }
+    },
+    "clm_542fbae76b": {
+      "id": "clm_542fbae76b",
+      "text": "The Amazon discharges more water than any other river on Earth.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s05"
+      ],
+      "evidence": [
+        {
+          "source_id": "s05",
+          "quote": "The Amazon is the largest river by discharge volume of water in the world, accounting for roughly one-fifth of the world's total river discharge.",
+          "kind": "related",
+          "grounding_score": 0.3927
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.3927,
+        "grounding_passed": false,
+        "best_source_id": "s05",
+        "best_passage": "The Amazon is the largest river by discharge volume of water in the world, accounting for roughly one-fifth of the world's total river discharge.",
+        "lexical_score": 0.375,
+        "semantic_score": 0.4103,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.002,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_faf1215bca": {
+      "id": "clm_faf1215bca",
+      "text": "Vitamin C is a water-soluble vitamin.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s06"
+      ],
+      "evidence": [
+        {
+          "source_id": "s06",
+          "quote": "Vitamin C, also known as ascorbic acid, is a water-soluble vitamin.",
+          "kind": "supporting",
+          "grounding_score": 0.8716
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.8716,
+        "grounding_passed": true,
+        "best_source_id": "s06",
+        "best_passage": "Vitamin C, also known as ascorbic acid, is a water-soluble vitamin. Because the body cannot store it, a regular dietary intake is necessary.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.7432,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "Vitamin C, also known as ascorbic acid, is a water-soluble vitamin.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": null
+      }
+    },
+    "clm_f5ab190b3b": {
+      "id": "clm_f5ab190b3b",
+      "text": "Honey can crystallize over time as glucose comes out of solution.",
+      "sub_question_id": "sq_0f6a31d71e",
+      "source_ids": [
+        "s07"
+      ],
+      "evidence": [
+        {
+          "source_id": "s07",
+          "quote": "Over time, honey naturally crystallizes as glucose precipitates out of solution, turning it into a semi-solid state.",
+          "kind": "supporting",
+          "grounding_score": 0.5937
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.5937,
+        "grounding_passed": true,
+        "best_source_id": "s07",
+        "best_passage": "Over time, honey naturally crystallizes as glucose precipitates out of solution, turning it into a semi-solid state. Gentle warming dissolves the crystals again.",
+        "lexical_score": 0.7143,
+        "semantic_score": 0.473,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "Over time, honey naturally crystallizes as glucose precipitates out of solution, turning it into a semi-solid state.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.0025,
+        "notes": null
+      }
+    },
+    "clm_934e8e3a73": {
+      "id": "clm_934e8e3a73",
+      "text": "The Sahara is the largest desert in the world.",
+      "sub_question_id": "sq_0f95df8b94",
+      "source_ids": [
+        "s08"
+      ],
+      "evidence": [
+        {
+          "source_id": "s08",
+          "quote": "While the Sahara is the largest hot desert, the largest desert overall is Antarctica, a polar desert whose area far exceeds that of the Sahara.",
+          "kind": "supporting",
+          "grounding_score": 0.7546
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.7546,
+        "grounding_passed": true,
+        "best_source_id": "s08",
+        "best_passage": "While the Sahara is the largest hot desert, the largest desert overall is Antarctica, a polar desert whose area far exceeds that of the Sahara.",
+        "lexical_score": 0.75,
+        "semantic_score": 0.7593,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "While the Sahara is the largest hot desert, the largest desert overall is Antarctica, a polar desert whose area far exceeds that of the Sahara.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": null
+      }
+    },
+    "clm_353d9cd75c": {
+      "id": "clm_353d9cd75c",
+      "text": "The Great Wall of China is visible from space with the naked eye.",
+      "sub_question_id": "sq_0f95df8b94",
+      "source_ids": [
+        "s09"
+      ],
+      "evidence": [
+        {
+          "source_id": "s09",
+          "quote": "Contrary to popular belief, the Great Wall of China is not visible from low Earth orbit with the naked eye.",
+          "kind": "refuting",
+          "grounding_score": 0.7663
+        }
+      ],
+      "status": "contradicted",
+      "verification": {
+        "status": "contradicted",
+        "grounding_score": 0.7663,
+        "grounding_passed": true,
+        "best_source_id": "s09",
+        "best_passage": "Contrary to popular belief, the Great Wall of China is not visible from low Earth orbit with the naked eye. Astronauts and NASA have repeatedly confirmed this.",
+        "lexical_score": 0.8571,
+        "semantic_score": 0.6755,
+        "judge_invoked": true,
+        "judge_verdict": "contradicted",
+        "judge_rationale": "Source overlaps the claim's terms but disagrees on polarity.",
+        "supporting_quote": null,
+        "refuting_quote": "Contrary to popular belief, the Great Wall of China is not visible from low Earth orbit with the naked eye.",
+        "cost_usd": 0.0,
+        "latency_s": 0.002,
+        "notes": null
+      }
+    },
+    "clm_e6f0066d42": {
+      "id": "clm_e6f0066d42",
+      "text": "Goldfish have a memory span of only a few seconds.",
+      "sub_question_id": "sq_0f95df8b94",
+      "source_ids": [
+        "s10"
+      ],
+      "evidence": [
+        {
+          "source_id": "s10",
+          "quote": "Research has debunked the popular myth: goldfish can remember things for months, not seconds, and can be trained to respond to specific cues and feeding times.",
+          "kind": "related",
+          "grounding_score": 0.2162
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.2162,
+        "grounding_passed": false,
+        "best_source_id": "s10",
+        "best_passage": "Research has debunked the popular myth: goldfish can remember things for months, not seconds, and can be trained to respond to specific cues and feeding times.",
+        "lexical_score": 0.3333,
+        "semantic_score": 0.099,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_b7fc30bb58": {
+      "id": "clm_b7fc30bb58",
+      "text": "Humans only use ten percent of their brains.",
+      "sub_question_id": "sq_0f95df8b94",
+      "source_ids": [
+        "s11"
+      ],
+      "evidence": [
+        {
+          "source_id": "s11",
+          "quote": "Neuroscience shows the ten-percent claim is false. Brain imaging demonstrates that virtually all regions of the brain are active over the course of a day, even during sleep.",
+          "kind": "related",
+          "grounding_score": 0.3015
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.3015,
+        "grounding_passed": false,
+        "best_source_id": "s11",
+        "best_passage": "Neuroscience shows the ten-percent claim is false. Brain imaging demonstrates that virtually all regions of the brain are active over the course of a day, even during sleep.",
+        "lexical_score": 0.3333,
+        "semantic_score": 0.2696,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.0025,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_9f8e157fe9": {
+      "id": "clm_9f8e157fe9",
+      "text": "Lightning never strikes the same place twice.",
+      "sub_question_id": "sq_0f95df8b94",
+      "source_ids": [
+        "s12"
+      ],
+      "evidence": [
+        {
+          "source_id": "s12",
+          "quote": "It is a myth that lightning never strikes the same place twice.",
+          "kind": "supporting",
+          "grounding_score": 0.7875
+        }
+      ],
+      "status": "supported",
+      "verification": {
+        "status": "supported",
+        "grounding_score": 0.7875,
+        "grounding_passed": true,
+        "best_source_id": "s12",
+        "best_passage": "It is a myth that lightning never strikes the same place twice. Tall structures such as the Empire State Building are struck dozens of times every year.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.575,
+        "judge_invoked": true,
+        "judge_verdict": "supported",
+        "judge_rationale": "Source covers the claim's content with high lexical overlap.",
+        "supporting_quote": "It is a myth that lightning never strikes the same place twice.",
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": null
+      }
+    },
+    "clm_f2f088ec56": {
+      "id": "clm_f2f088ec56",
+      "text": "Electric vehicles produce zero lifecycle carbon emissions.",
+      "sub_question_id": "sq_0f95df8b94",
+      "source_ids": [
+        "s13"
+      ],
+      "evidence": [
+        {
+          "source_id": "s13",
+          "quote": "Electric vehicles produce no tailpipe emissions, but their lifecycle carbon emissions are not zero: they depend on how the charging electricity is generated and on emissions from battery manufacturing.",
+          "kind": "refuting",
+          "grounding_score": 0.8026
+        }
+      ],
+      "status": "contradicted",
+      "verification": {
+        "status": "contradicted",
+        "grounding_score": 0.8026,
+        "grounding_passed": true,
+        "best_source_id": "s13",
+        "best_passage": "Electric vehicles produce no tailpipe emissions, but their lifecycle carbon emissions are not zero: they depend on how the charging electricity is generated and on emissions from battery manufacturing.",
+        "lexical_score": 1.0,
+        "semantic_score": 0.6052,
+        "judge_invoked": true,
+        "judge_verdict": "contradicted",
+        "judge_rationale": "Source overlaps the claim's terms but disagrees on polarity.",
+        "supporting_quote": null,
+        "refuting_quote": "Electric vehicles produce no tailpipe emissions, but their lifecycle carbon emissions are not zero: they depend on how the charging electricity is generated and on emissions from battery manufacturing.",
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": null
+      }
+    },
+    "clm_c5389bda9a": {
+      "id": "clm_c5389bda9a",
+      "text": "Saturn has more than 140 confirmed moons.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s14"
+      ],
+      "evidence": [
+        {
+          "source_id": "s14",
+          "quote": "Saturn is a gas giant and the sixth planet from the Sun. It is famous for its prominent ring system, which is made largely of ice particles with a smaller amount of rocky debris.",
+          "kind": "related",
+          "grounding_score": 0.1836
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.1836,
+        "grounding_passed": false,
+        "best_source_id": "s14",
+        "best_passage": "Saturn is a gas giant and the sixth planet from the Sun. It is famous for its prominent ring system, which is made largely of ice particles with a smaller amount of rocky debris.",
+        "lexical_score": 0.2,
+        "semantic_score": 0.1672,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.003,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_f8572c7bc1": {
+      "id": "clm_f8572c7bc1",
+      "text": "Regular meditation lowers blood pressure in adults with hypertension.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s15"
+      ],
+      "evidence": [
+        {
+          "source_id": "s15",
+          "quote": "Meditation is a family of practices with roots in ancient contemplative traditions. Today it is widely used for relaxation and stress reduction.",
+          "kind": "related",
+          "grounding_score": 0.2022
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.2022,
+        "grounding_passed": false,
+        "best_source_id": "s15",
+        "best_passage": "Meditation is a family of practices with roots in ancient contemplative traditions. Today it is widely used for relaxation and stress reduction.",
+        "lexical_score": 0.1429,
+        "semantic_score": 0.2615,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.0025,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_c85a5a96c6": {
+      "id": "clm_c85a5a96c6",
+      "text": "The company's revenue grew thirty percent in 2023.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s16"
+      ],
+      "evidence": [
+        {
+          "source_id": "s16",
+          "quote": "The company was founded in 1998 and is headquartered in California. It employs several thousand people across offices worldwide.",
+          "kind": "related",
+          "grounding_score": 0.2288
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.2288,
+        "grounding_passed": false,
+        "best_source_id": "s16",
+        "best_passage": "The company was founded in 1998 and is headquartered in California. It employs several thousand people across offices worldwide.",
+        "lexical_score": 0.1667,
+        "semantic_score": 0.291,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.002,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_928c876d81": {
+      "id": "clm_928c876d81",
+      "text": "The protein-folding problem was substantially advanced by deep learning in 2020.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s17"
+      ],
+      "evidence": [
+        {
+          "source_id": "s17",
+          "quote": "The recipe calls for two cups of flour, a teaspoon of baking soda, a pinch of salt, and one egg, baked at 180 degrees Celsius for twenty minutes.",
+          "kind": "related",
+          "grounding_score": 0.0456
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.0456,
+        "grounding_passed": false,
+        "best_source_id": "s17",
+        "best_passage": "The recipe calls for two cups of flour, a teaspoon of baking soda, a pinch of salt, and one egg, baked at 180 degrees Celsius for twenty minutes.",
+        "lexical_score": 0.0,
+        "semantic_score": 0.0913,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.0035,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_f3912ff9bd": {
+      "id": "clm_f3912ff9bd",
+      "text": "Tokyo is the most populous metropolitan area in the world.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s18"
+      ],
+      "evidence": [
+        {
+          "source_id": "s18",
+          "quote": "Tokyo is the capital of Japan and one of the world's major financial centers, known for a dense blend of traditional temples and modern skyscrapers.",
+          "kind": "related",
+          "grounding_score": 0.3591
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.3591,
+        "grounding_passed": false,
+        "best_source_id": "s18",
+        "best_passage": "Tokyo is the capital of Japan and one of the world's major financial centers, known for a dense blend of traditional temples and modern skyscrapers.",
+        "lexical_score": 0.3333,
+        "semantic_score": 0.3849,
+        "judge_invoked": false,
+        "judge_verdict": null,
+        "judge_rationale": null,
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.002,
+        "notes": "Grounding below threshold; abstained without invoking the judge."
+      }
+    },
+    "clm_784a34b1a0": {
+      "id": "clm_784a34b1a0",
+      "text": "Moderate coffee consumption increases the risk of heart disease.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s19a",
+        "s19b"
+      ],
+      "evidence": [
+        {
+          "source_id": "s19a",
+          "quote": "A large cohort study found that moderate coffee consumption was associated with a lower risk of heart disease compared with no coffee consumption.",
+          "kind": "refuting",
+          "grounding_score": 0.7103
+        }
+      ],
+      "status": "contradicted",
+      "verification": {
+        "status": "contradicted",
+        "grounding_score": 0.7103,
+        "grounding_passed": true,
+        "best_source_id": "s19a",
+        "best_passage": "A large cohort study found that moderate coffee consumption was associated with a lower risk of heart disease compared with no coffee consumption.",
+        "lexical_score": 0.8571,
+        "semantic_score": 0.5634,
+        "judge_invoked": true,
+        "judge_verdict": "contradicted",
+        "judge_rationale": "Source overlaps the claim's terms but disagrees on polarity.",
+        "supporting_quote": null,
+        "refuting_quote": "A large cohort study found that moderate coffee consumption was associated with a lower risk of heart disease compared with no coffee consumption.",
+        "cost_usd": 0.0,
+        "latency_s": 0.0035,
+        "notes": null
+      }
+    },
+    "clm_8e71be38c9": {
+      "id": "clm_8e71be38c9",
+      "text": "A daily glass of red wine is beneficial for heart health.",
+      "sub_question_id": "sq_9bf6743f87",
+      "source_ids": [
+        "s20a",
+        "s20b"
+      ],
+      "evidence": [
+        {
+          "source_id": "s20a",
+          "quote": "Some observational studies have associated moderate red wine intake with improved heart health, attributed to antioxidant compounds such as resveratrol.",
+          "kind": "related",
+          "grounding_score": 0.4206
+        }
+      ],
+      "status": "unverifiable",
+      "verification": {
+        "status": "unverifiable",
+        "grounding_score": 0.4206,
+        "grounding_passed": true,
+        "best_source_id": "s20a",
+        "best_passage": "Some observational studies have associated moderate red wine intake with improved heart health, attributed to antioxidant compounds such as resveratrol.",
+        "lexical_score": 0.5714,
+        "semantic_score": 0.2697,
+        "judge_invoked": true,
+        "judge_verdict": "not_addressed",
+        "judge_rationale": "Source is on-topic but does not clearly state the claim.",
+        "supporting_quote": null,
+        "refuting_quote": null,
+        "cost_usd": 0.0,
+        "latency_s": 0.002,
+        "notes": null
+      }
+    }
+  },
+  "sources": {
+    "s01": {
+      "id": "s01",
+      "title": "Great Barrier Reef",
+      "content": "The Great Barrier Reef, off the coast of Queensland, Australia, is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s02": {
+      "id": "s02",
+      "title": "Boiling point of water",
+      "content": "At standard atmospheric pressure, which is the pressure at sea level, pure water boils at 100 degrees Celsius, equivalent to 212 degrees Fahrenheit.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s03": {
+      "id": "s03",
+      "title": "Python (programming language)",
+      "content": "Python is an interpreted, high-level, general-purpose programming language. It is dynamically typed and garbage-collected, and was created by Guido van Rossum.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s04": {
+      "id": "s04",
+      "title": "Apollo 11",
+      "content": "On July 20, 1969, the Apollo 11 mission landed the first two humans on the Moon. Commander Neil Armstrong and pilot Buzz Aldrin walked on the lunar surface.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s05": {
+      "id": "s05",
+      "title": "Amazon River",
+      "content": "The Amazon is the largest river by discharge volume of water in the world, accounting for roughly one-fifth of the world's total river discharge.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s06": {
+      "id": "s06",
+      "title": "Vitamin C",
+      "content": "Vitamin C, also known as ascorbic acid, is a water-soluble vitamin. Because the body cannot store it, a regular dietary intake is necessary.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s07": {
+      "id": "s07",
+      "title": "Honey crystallization",
+      "content": "Over time, honey naturally crystallizes as glucose precipitates out of solution, turning it into a semi-solid state. Gentle warming dissolves the crystals again.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s08": {
+      "id": "s08",
+      "title": "Largest deserts",
+      "content": "While the Sahara is the largest hot desert, the largest desert overall is Antarctica, a polar desert whose area far exceeds that of the Sahara.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s09": {
+      "id": "s09",
+      "title": "Great Wall visibility",
+      "content": "Contrary to popular belief, the Great Wall of China is not visible from low Earth orbit with the naked eye. Astronauts and NASA have repeatedly confirmed this.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s10": {
+      "id": "s10",
+      "title": "Goldfish memory",
+      "content": "Research has debunked the popular myth: goldfish can remember things for months, not seconds, and can be trained to respond to specific cues and feeding times.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s11": {
+      "id": "s11",
+      "title": "Ten percent myth",
+      "content": "Neuroscience shows the ten-percent claim is false. Brain imaging demonstrates that virtually all regions of the brain are active over the course of a day, even during sleep.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s12": {
+      "id": "s12",
+      "title": "Lightning facts",
+      "content": "It is a myth that lightning never strikes the same place twice. Tall structures such as the Empire State Building are struck dozens of times every year.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s13": {
+      "id": "s13",
+      "title": "EV emissions",
+      "content": "Electric vehicles produce no tailpipe emissions, but their lifecycle carbon emissions are not zero: they depend on how the charging electricity is generated and on emissions from battery manufacturing.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s14": {
+      "id": "s14",
+      "title": "Saturn",
+      "content": "Saturn is a gas giant and the sixth planet from the Sun. It is famous for its prominent ring system, which is made largely of ice particles with a smaller amount of rocky debris.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s15": {
+      "id": "s15",
+      "title": "Meditation overview",
+      "content": "Meditation is a family of practices with roots in ancient contemplative traditions. Today it is widely used for relaxation and stress reduction.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s16": {
+      "id": "s16",
+      "title": "Company profile",
+      "content": "The company was founded in 1998 and is headquartered in California. It employs several thousand people across offices worldwide.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s17": {
+      "id": "s17",
+      "title": "A muffin recipe",
+      "content": "The recipe calls for two cups of flour, a teaspoon of baking soda, a pinch of salt, and one egg, baked at 180 degrees Celsius for twenty minutes.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s18": {
+      "id": "s18",
+      "title": "Tokyo",
+      "content": "Tokyo is the capital of Japan and one of the world's major financial centers, known for a dense blend of traditional temples and modern skyscrapers.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s19a": {
+      "id": "s19a",
+      "title": "Coffee cohort study",
+      "content": "A large cohort study found that moderate coffee consumption was associated with a lower risk of heart disease compared with no coffee consumption.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s19b": {
+      "id": "s19b",
+      "title": "Coffee and the heart",
+      "content": "Some studies have reported that very heavy coffee consumption may raise the risk of cardiovascular problems in certain susceptible individuals.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s20a": {
+      "id": "s20a",
+      "title": "Red wine antioxidants",
+      "content": "Some observational studies have associated moderate red wine intake with improved heart health, attributed to antioxidant compounds such as resveratrol.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    },
+    "s20b": {
+      "id": "s20b",
+      "title": "Alcohol guidelines update",
+      "content": "Recent reviews conclude there is no safe level of alcohol consumption and that earlier cardioprotective claims for red wine were likely overstated and confounded.",
+      "url": null,
+      "snippet": null,
+      "provider": null,
+      "score": null
+    }
+  },
+  "dropped_claim_ids": [],
+  "trace": [],
+  "metrics": {
+    "total_cost_usd": 0.0,
+    "total_latency_s": 0.0,
+    "per_node_latency_s": {},
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "llm_calls": 0,
+    "status_counts": {
+      "supported": 8,
+      "unverifiable": 9,
+      "contradicted": 3
+    }
+  },
+  "critic_enabled": true,
+  "created_at": 1781810563.1675694
+}

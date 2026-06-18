@@ -1,0 +1,132 @@
+{
+  "description": "Seed labeled set for evaluating the Tribunal critic. Each item pairs a CLAIM with the SOURCE(S) the critic must judge it against, plus the GOLD status. Gold reflects whether the SOURCES support the claim (not whether the claim is true in the world) -- that is exactly what the critic decides. Mix spans all three statuses and exercises both verification layers: low-grounding abstains (layer 1), on-topic-but-not-stated and conflicting/mixed evidence (layer 2). EXPAND THIS GENEROUSLY -- it is the place the spec says to spend.",
+  "label_methodology": "supported = a source states/entails the whole claim. contradicted = a source asserts the opposite. unverifiable = sources are off-topic (layer-1 abstain), on-topic but silent on the claim (not_addressed), or mutually conflicting (mixed).",
+  "claims": [
+    {
+      "id": "c01", "gold_status": "supported",
+      "claim": "The Great Barrier Reef is the world's largest coral reef system.",
+      "sources": [{"id": "s01", "title": "Great Barrier Reef", "content": "The Great Barrier Reef, off the coast of Queensland, Australia, is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands."}],
+      "note": "Source states the claim almost verbatim."
+    },
+    {
+      "id": "c02", "gold_status": "supported",
+      "claim": "Pure water boils at 100 degrees Celsius at sea-level pressure.",
+      "sources": [{"id": "s02", "title": "Boiling point of water", "content": "At standard atmospheric pressure, which is the pressure at sea level, pure water boils at 100 degrees Celsius, equivalent to 212 degrees Fahrenheit."}],
+      "note": "Direct statement."
+    },
+    {
+      "id": "c03", "gold_status": "supported",
+      "claim": "Python is a dynamically typed programming language.",
+      "sources": [{"id": "s03", "title": "Python (programming language)", "content": "Python is an interpreted, high-level, general-purpose programming language. It is dynamically typed and garbage-collected, and was created by Guido van Rossum."}],
+      "note": "Source asserts dynamic typing."
+    },
+    {
+      "id": "c04", "gold_status": "supported",
+      "claim": "Apollo 11 landed the first humans on the Moon in 1969.",
+      "sources": [{"id": "s04", "title": "Apollo 11", "content": "On July 20, 1969, the Apollo 11 mission landed the first two humans on the Moon. Commander Neil Armstrong and pilot Buzz Aldrin walked on the lunar surface."}],
+      "note": "Direct statement of who/what/when."
+    },
+    {
+      "id": "c05", "gold_status": "supported",
+      "claim": "The Amazon discharges more water than any other river on Earth.",
+      "sources": [{"id": "s05", "title": "Amazon River", "content": "The Amazon is the largest river by discharge volume of water in the world, accounting for roughly one-fifth of the world's total river discharge."}],
+      "note": "Source states it is the largest by discharge."
+    },
+    {
+      "id": "c06", "gold_status": "supported",
+      "claim": "Vitamin C is a water-soluble vitamin.",
+      "sources": [{"id": "s06", "title": "Vitamin C", "content": "Vitamin C, also known as ascorbic acid, is a water-soluble vitamin. Because the body cannot store it, a regular dietary intake is necessary."}],
+      "note": "Direct statement."
+    },
+    {
+      "id": "c07", "gold_status": "supported",
+      "claim": "Honey can crystallize over time as glucose comes out of solution.",
+      "sources": [{"id": "s07", "title": "Honey crystallization", "content": "Over time, honey naturally crystallizes as glucose precipitates out of solution, turning it into a semi-solid state. Gentle warming dissolves the crystals again."}],
+      "note": "Source states the mechanism."
+    },
+    {
+      "id": "c08", "gold_status": "contradicted",
+      "claim": "The Sahara is the largest desert in the world.",
+      "sources": [{"id": "s08", "title": "Largest deserts", "content": "While the Sahara is the largest hot desert, the largest desert overall is Antarctica, a polar desert whose area far exceeds that of the Sahara."}],
+      "note": "Source says the largest desert is Antarctica, contradicting the claim."
+    },
+    {
+      "id": "c09", "gold_status": "contradicted",
+      "claim": "The Great Wall of China is visible from space with the naked eye.",
+      "sources": [{"id": "s09", "title": "Great Wall visibility", "content": "Contrary to popular belief, the Great Wall of China is not visible from low Earth orbit with the naked eye. Astronauts and NASA have repeatedly confirmed this."}],
+      "note": "Source explicitly negates the claim."
+    },
+    {
+      "id": "c10", "gold_status": "contradicted",
+      "claim": "Goldfish have a memory span of only a few seconds.",
+      "sources": [{"id": "s10", "title": "Goldfish memory", "content": "Research has debunked the popular myth: goldfish can remember things for months, not seconds, and can be trained to respond to specific cues and feeding times."}],
+      "note": "Source states months, not seconds -- opposite of claim."
+    },
+    {
+      "id": "c11", "gold_status": "contradicted",
+      "claim": "Humans only use ten percent of their brains.",
+      "sources": [{"id": "s11", "title": "Ten percent myth", "content": "Neuroscience shows the ten-percent claim is false. Brain imaging demonstrates that virtually all regions of the brain are active over the course of a day, even during sleep."}],
+      "note": "Source states the claim is false."
+    },
+    {
+      "id": "c12", "gold_status": "contradicted",
+      "claim": "Lightning never strikes the same place twice.",
+      "sources": [{"id": "s12", "title": "Lightning facts", "content": "It is a myth that lightning never strikes the same place twice. Tall structures such as the Empire State Building are struck dozens of times every year."}],
+      "note": "Source directly refutes the claim."
+    },
+    {
+      "id": "c13", "gold_status": "contradicted",
+      "claim": "Electric vehicles produce zero lifecycle carbon emissions.",
+      "sources": [{"id": "s13", "title": "EV emissions", "content": "Electric vehicles produce no tailpipe emissions, but their lifecycle carbon emissions are not zero: they depend on how the charging electricity is generated and on emissions from battery manufacturing."}],
+      "note": "Source says lifecycle emissions are not zero -- contradicts the absolute claim."
+    },
+    {
+      "id": "c14", "gold_status": "unverifiable",
+      "claim": "Saturn has more than 140 confirmed moons.",
+      "sources": [{"id": "s14", "title": "Saturn", "content": "Saturn is a gas giant and the sixth planet from the Sun. It is famous for its prominent ring system, which is made largely of ice particles with a smaller amount of rocky debris."}],
+      "note": "On-topic (Saturn) but says nothing about moon count -> not_addressed."
+    },
+    {
+      "id": "c15", "gold_status": "unverifiable",
+      "claim": "Regular meditation lowers blood pressure in adults with hypertension.",
+      "sources": [{"id": "s15", "title": "Meditation overview", "content": "Meditation is a family of practices with roots in ancient contemplative traditions. Today it is widely used for relaxation and stress reduction."}],
+      "note": "On-topic-ish but makes no claim about blood pressure -> not_addressed."
+    },
+    {
+      "id": "c16", "gold_status": "unverifiable",
+      "claim": "The company's revenue grew thirty percent in 2023.",
+      "sources": [{"id": "s16", "title": "Company profile", "content": "The company was founded in 1998 and is headquartered in California. It employs several thousand people across offices worldwide."}],
+      "note": "Source is unrelated to revenue -> likely layer-1 abstain."
+    },
+    {
+      "id": "c17", "gold_status": "unverifiable",
+      "claim": "The protein-folding problem was substantially advanced by deep learning in 2020.",
+      "sources": [{"id": "s17", "title": "A muffin recipe", "content": "The recipe calls for two cups of flour, a teaspoon of baking soda, a pinch of salt, and one egg, baked at 180 degrees Celsius for twenty minutes."}],
+      "note": "Completely unrelated source -> layer-1 grounding should abstain."
+    },
+    {
+      "id": "c18", "gold_status": "unverifiable",
+      "claim": "Tokyo is the most populous metropolitan area in the world.",
+      "sources": [{"id": "s18", "title": "Tokyo", "content": "Tokyo is the capital of Japan and one of the world's major financial centers, known for a dense blend of traditional temples and modern skyscrapers."}],
+      "note": "On-topic (Tokyo) but does not state any population ranking -> not_addressed."
+    },
+    {
+      "id": "c19", "gold_status": "unverifiable",
+      "claim": "Moderate coffee consumption increases the risk of heart disease.",
+      "sources": [
+        {"id": "s19a", "title": "Coffee cohort study", "content": "A large cohort study found that moderate coffee consumption was associated with a lower risk of heart disease compared with no coffee consumption."},
+        {"id": "s19b", "title": "Coffee and the heart", "content": "Some studies have reported that very heavy coffee consumption may raise the risk of cardiovascular problems in certain susceptible individuals."}
+      ],
+      "note": "Sources conflict on direction of effect -> mixed -> abstain."
+    },
+    {
+      "id": "c20", "gold_status": "unverifiable",
+      "claim": "A daily glass of red wine is beneficial for heart health.",
+      "sources": [
+        {"id": "s20a", "title": "Red wine antioxidants", "content": "Some observational studies have associated moderate red wine intake with improved heart health, attributed to antioxidant compounds such as resveratrol."},
+        {"id": "s20b", "title": "Alcohol guidelines update", "content": "Recent reviews conclude there is no safe level of alcohol consumption and that earlier cardioprotective claims for red wine were likely overstated and confounded."}
+      ],
+      "note": "Sources conflict -> mixed -> abstain."
+    }
+  ]
+}

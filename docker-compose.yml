@@ -1,0 +1,25 @@
+# Reproducible two-service stack: FastAPI backend + nginx-served React frontend.
+#   cp .env.example .env   # (optional: add keys; with none it runs fully offline)
+#   docker compose up --build
+# Then open http://localhost:5173
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      - ANONYMIZED_TELEMETRY=False
+      - TRIBUNAL_API_HOST=0.0.0.0
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend

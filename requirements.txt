@@ -1,0 +1,24 @@
+# --- Tribunal runtime dependencies (pinned to compatible ranges) ---
+# Core
+pydantic>=2.6,<3.0
+python-dotenv>=1.0
+numpy>=1.26
+
+# Orchestration uses a hand-rolled state machine (see tribunal/orchestration),
+# so LangGraph is intentionally NOT a dependency. See README "Design Decisions".
+
+# LLM providers (only the one you configure is required at runtime)
+openai>=1.30
+anthropic>=0.34
+
+# Retrieval + vector store
+chromadb>=0.5,<0.7
+httpx>=0.27          # Brave search + generic HTTP
+tavily-python>=0.5   # Tavily search client (optional; guarded import)
+
+# Backend API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# Dev / test
+pytest>=8.0
